@@ -12,7 +12,7 @@
 
 ###
 
-<p align="left">🛠️Hi, I'm a Software Engineer at Capgemini .<br>📚 Currently learning Docker and Cloud Native Development.<br>🎲 Hobbies : Reading and playing chess.</p>
+<p align="left">🛠️Hi, I'm a Software Engineer at Capgemini .<br>📚 Currently learning Go and Cloud Native Development.<br>🎲 Hobbies : Reading and playing chess.</p>
 
 ###
 
